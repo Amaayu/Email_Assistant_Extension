@@ -1,0 +1,9 @@
+spring:
+  application:
+  name: email-replay
+
+
+gemini:
+  api:
+    url: https://generativelanguage.googleapis.com
+    key: AIzaSyBxSUAY2fNMN80HHQ5GlPtAVdHNfhA2IjA
